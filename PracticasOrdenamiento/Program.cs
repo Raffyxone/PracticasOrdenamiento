@@ -10,7 +10,7 @@ namespace PracticasOrdenamiento
         {
             UtilidadesConsola consola = new UtilidadesConsola();
 
-            // Cada menú encapsula sus propios datos y su algoritmo correspondiente
+            //Cada menú encapsula sus propios datos y su algoritmo correspondiente
             MenuBiblioteca menuBiblioteca = new MenuBiblioteca(consola);
             MenuInventario menuInventario = new MenuInventario(consola);
             MenuCarrera menuCarrera = new MenuCarrera(consola);
@@ -33,7 +33,7 @@ namespace PracticasOrdenamiento
                 else if (opcion == "4") continuar = false;
                 else
                 {
-                    consola.MostrarError("Error: Opción no válida.");
+                    consola.MostrarError("Error. Opción no válida. Seleccione entre los números 1 y 4.");
                     consola.Pausar();
                 }
             }

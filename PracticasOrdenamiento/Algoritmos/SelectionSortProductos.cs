@@ -1,6 +1,6 @@
 ﻿using System;
 using PracticasOrdenamiento.Consola;
-using PracticasOrdenamiento.Modelos;
+using PracticasOrdenamiento.Models;
 
 namespace PracticasOrdenamiento.Algoritmos
 {

@@ -1,4 +1,4 @@
-﻿namespace PracticasOrdenamiento.Modelos
+﻿namespace PracticasOrdenamiento.Models
 {
     public class Libro
     {

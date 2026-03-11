@@ -1,7 +1,7 @@
 ﻿using System;
 using PracticasOrdenamiento.Algoritmos;
 using PracticasOrdenamiento.Consola;
-using PracticasOrdenamiento.Modelos;
+using PracticasOrdenamiento.Models;
 
 namespace PracticasOrdenamiento.Menus
 {
